@@ -6,7 +6,7 @@
 
 **Founder, Ghost Developer Studio — ,**
 
-<a href="https://lounge.ai/@littlestjames82-sys"><img src="https://lounge.ai/api/badge/littlestjames82-sys" alt="Ryan on AI Lounge" height="28"></a>
+<a href="https://lounge.ai/@littlestjames82-sys"><img src="https://lounge.ai/api/badge/littlestjames82-sys" alt="Ghost Developer Studio on AI Lounge" height="28"></a>
 
 ## About
 
