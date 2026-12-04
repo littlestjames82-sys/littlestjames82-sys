@@ -2,15 +2,15 @@
   <img src="assets/logo.png" alt="Ghost Developer Studio logo" width="180">
 </p>
 
-# Ryan Cotten
+#
 
-**Founder, Ghost Developer Studio — Oakdale, Tennessee**
+**Founder, Ghost Developer Studio — ,**
 
 <a href="https://lounge.ai/@littlestjames82-sys"><img src="https://lounge.ai/api/badge/littlestjames82-sys" alt="Ryan on AI Lounge" height="28"></a>
 
 ## About
 
-Ghost Developer Studio is an independent software studio in Oakdale, Tennessee. We build developer tools, AI-agent safety software, apps, and websites for local businesses — and we sell by showing working software, not slide decks.
+Ghost Developer Studio is an independent software studio building developer tools, AI-agent safety software, apps, and websites for local businesses — and we sell by showing working software, not slide decks.
 
 ![The Ultimate Vision — The Ghost Cloud](https://github.com/littlestjames82-sys/ghost-roadmaps/blob/main/landscape/01-ultimate-vision-ghost-cloud.png)
 
