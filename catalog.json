@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "python-cli",
+      "name": "Python CLI",
+      "description": "argparse skeleton that runs today",
+      "version": "1.0.0",
+      "main": "main.py",
+      "starter": "This is {{name}}, a new Python CLI. Read main.py, then suggest the first real feature to build and start on it.",
+      "variables": [
+        "name"
+      ],
+      "files": [
+        {
+          "path": "main.py",
+          "size": 507
+        },
+        {
+          "path": "README.md",
+          "size": 118
+        }
+      ]
+    },
+    {
+      "id": "python-lib",
+      "name": "Python library + tests",
+      "description": "package layout with a passing test suite",
+      "version": "1.0.0",
+      "main": "{{pkg}}/core.py",
+      "starter": "This is {{name}}, a new Python library. The package is in {{pkg}}/ with tests in tests/. Suggest a first useful function to add, with tests.",
+      "variables": [
+        "pkg",
+        "name"
+      ],
+      "files": [
+        {
+          "path": "{{pkg}}/__init__.py",
+          "size": 70
+        },
+        {
+          "path": "{{pkg}}/core.py",
+          "size": 78
+        },
+        {
+          "path": "tests/test_core.py",
+          "size": 249
+        },
+        {
+          "path": "README.md",
+          "size": 127
+        }
+      ]
+    },
+    {
+      "id": "static-site",
+      "name": "Static site",
+      "description": "one-page site skeleton (the studio pattern)",
+      "version": "1.0.0",
+      "main": "index.html",
+      "starter": "This is {{name}}, a new static site. Read index.html and style.css, then help me write the real copy for the 'What we do' section.",
+      "variables": [
+        "name",
+        "year"
+      ],
+      "files": [
+        {
+          "path": "index.html",
+          "size": 574
+        },
+        {
+          "path": "style.css",
+          "size": 310
+        },
+        {
+          "path": "README.md",
+          "size": 114
+        }
+      ]
+    },
+    {
+      "id": "node-cli",
+      "name": "Node CLI",
+      "description": "dependency-free Node tool (ES modules)",
+      "version": "1.0.0",
+      "main": "index.mjs",
+      "starter": "This is {{name}}, a new Node CLI with no dependencies. Read index.mjs, then suggest the first real feature to build.",
+      "variables": [
+        "name"
+      ],
+      "files": [
+        {
+          "path": "index.mjs",
+          "size": 276
+        },
+        {
+          "path": "package.json",
+          "size": 151
+        },
+        {
+          "path": "README.md",
+          "size": 78
+        }
+      ]
+    },
+    {
+      "id": "gguf-tool",
+      "name": "GGUF tool script",
+      "description": "Python script that talks to your local model",
+      "version": "1.0.0",
+      "main": "gguf_tool.py",
+      "starter": "This is {{name}}, a small tool that talks to a local llama.cpp server. Read gguf_tool.py and suggest one improvement.",
+      "variables": [
+        "name"
+      ],
+      "files": [
+        {
+          "path": "gguf_tool.py",
+          "size": 937
+        },
+        {
+          "path": "README.md",
+          "size": 191
+        }
+      ]
+    },
+    {
+      "id": "pwa-starter",
+      "name": "PWA starter",
+      "description": "installable web app skeleton (manifest + service worker)",
+      "version": "1.0.0",
+      "main": "index.html",
+      "starter": "This is {{name}}, a new installable web app. Read index.html, manifest.json and sw.js, then help me turn the placeholder page into the real thing.",
+      "variables": [
+        "name"
+      ],
+      "files": [
+        {
+          "path": "index.html",
+          "size": 605
+        },
+        {
+          "path": "manifest.json",
+          "size": 161
+        },
+        {
+          "path": "sw.js",
+          "size": 445
+        },
+        {
+          "path": "style.css",
+          "size": 156
+        },
+        {
+          "path": "README.md",
+          "size": 265
+        }
+      ]
+    },
+    {
+      "id": "blank",
+      "name": "Blank",
+      "description": "just a README and a starter prompt",
+      "version": "1.0.0",
+      "main": "README.md",
+      "starter": "This is {{name}}, a blank project. Ask me what I want to build, then help me plan the first files.",
+      "variables": [
+        "name"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "size": 70
+        }
+      ]
+    }
+  ]
+}
